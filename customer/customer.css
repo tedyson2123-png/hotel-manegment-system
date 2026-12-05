@@ -1,0 +1,483 @@
+@import url('../admin/admin.css');
+
+/* ════════════════════════════════════════════════════════
+   CUSTOMER PORTAL — COMPLETE STYLESHEET
+   Extends admin.css with customer-specific components
+════════════════════════════════════════════════════════ */
+
+/* ── Step labels (Book a Room form) ──────────────────── */
+.order-step-label {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--dark);
+  margin-bottom: 1rem;
+}
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* ── Booking summary box ─────────────────────────────── */
+.booking-summary-box {
+  background: var(--light);
+  padding: .75rem 1rem;
+  border-radius: var(--radius);
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+/* ── Room selection cards ────────────────────────────── */
+.room-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.room-select-card {
+  border: 2px solid var(--gray-l);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  cursor: pointer;
+  transition: border-color .2s, background .2s, box-shadow .2s;
+  background: #fff;
+}
+.room-select-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 2px 12px rgba(37,99,235,.1);
+}
+.room-select-card.selected {
+  border-color: var(--primary);
+  background: #EFF6FF;
+  box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+}
+.room-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .5rem;
+}
+.room-floor { font-size: .78rem; color: var(--gray); }
+.room-select-card h4 { color: var(--primary); margin: 0 0 .25rem; font-size: .95rem; }
+.room-meta  { font-size: .8rem; color: var(--gray); margin: 0 0 .3rem; }
+.room-desc  { font-size: .76rem; color: var(--gray); margin-top: .4rem; line-height: 1.4; }
+.room-select-card .price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-d);
+}
+
+/* ════════════════════════════════════════════════════════
+   FOOD ORDER & ROOM SERVICE
+════════════════════════════════════════════════════════ */
+
+/* ── Active room badge in card header ────────────────── */
+.order-room-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  background: #EFF6FF;
+  color: #2563EB;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 20px;
+  padding: .3rem .9rem;
+  font-size: .82rem;
+  font-weight: 600;
+}
+
+/* ── No active booking warning ───────────────────────── */
+.order-no-booking {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #FEF3C7;
+  border: 1.5px solid #FDE68A;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  color: #92400E;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+.order-no-booking > i { font-size: 1.5rem; flex-shrink: 0; margin-top: .1rem; }
+
+/* ── Room service info note ──────────────────────────── */
+.rs-info-note {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 10px;
+  padding: .75rem 1rem;
+  font-size: .85rem;
+  color: #1E40AF;
+  margin-bottom: 1.25rem;
+}
+.rs-info-note i { margin-right: .4rem; }
+
+/* ── Category Tabs ───────────────────────────────────── */
+.menu-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+}
+.menu-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .45rem 1rem;
+  border: 1.5px solid var(--gray-l);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--gray);
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .18s;
+}
+.menu-tab:hover  { border-color: var(--primary); color: var(--primary); }
+.menu-tab.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+/* ── Food Menu Grid ──────────────────────────────────── */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.menu-item-card {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  border: 1.5px solid var(--gray-l);
+  border-radius: 12px;
+  padding: .9rem 1rem;
+  background: #fff;
+  transition: border-color .18s, box-shadow .18s;
+}
+.menu-item-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 2px 10px rgba(37,99,235,.08);
+}
+.menu-item-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #EFF6FF;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+.menu-item-info          { flex: 1; min-width: 0; }
+.menu-item-info h4       { font-size: .88rem; font-weight: 700; color: var(--dark); margin: 0 0 .2rem; }
+.menu-item-info p        { font-size: .75rem; color: var(--gray); margin: 0 0 .3rem; line-height: 1.4; }
+.menu-price              { font-size: .85rem; font-weight: 800; color: var(--accent-d); }
+
+.btn-add-cart {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: .9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .15s, transform .1s;
+}
+.btn-add-cart:hover { background: #1D4ED8; transform: scale(1.08); }
+
+/* ── Room Service Grid ───────────────────────────────── */
+.rs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.rs-item-card {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  border: 1.5px solid var(--gray-l);
+  border-radius: 12px;
+  padding: .9rem 1rem;
+  background: #fff;
+  transition: border-color .18s;
+}
+.rs-item-card:hover { border-color: #A78BFA; }
+.rs-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #EDE9FE;
+  color: #7C3AED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+.rs-info      { flex: 1; min-width: 0; }
+.rs-info h4   { font-size: .85rem; font-weight: 700; color: var(--dark); margin: 0 0 .2rem; }
+.rs-price     { font-size: .78rem; font-weight: 700; color: #7C3AED; }
+
+.btn-add-rs {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: none;
+  background: #7C3AED;
+  color: #fff;
+  font-size: .9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .15s, transform .1s;
+}
+.btn-add-rs:hover { background: #6D28D9; transform: scale(1.08); }
+
+/* ════════════════════════════════════════════════════════
+   CART / REQUEST LIST
+════════════════════════════════════════════════════════ */
+.order-cart {
+  background: #F8FAFC;
+  border: 1.5px solid var(--gray-l);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-top: .75rem;
+}
+.cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: .85rem;
+}
+.cart-header h4 { font-size: .95rem; font-weight: 700; color: var(--dark); margin: 0; }
+
+.cart-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  font-size: .7rem;
+  font-weight: 700;
+  margin-left: .4rem;
+}
+
+.btn-clear-cart {
+  background: none;
+  border: 1.5px solid #FCA5A5;
+  color: #DC2626;
+  border-radius: 8px;
+  padding: .28rem .75rem;
+  font-size: .78rem;
+  cursor: pointer;
+  transition: background .15s;
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+.btn-clear-cart:hover { background: #FEE2E2; }
+
+.cart-list {
+  list-style: none;
+  margin: 0 0 .85rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  max-height: 240px;
+  overflow-y: auto;
+}
+.cart-empty-msg {
+  color: var(--gray);
+  font-size: .85rem;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  background: #fff;
+  border: 1px solid var(--gray-l);
+  border-radius: 8px;
+  padding: .45rem .75rem;
+  font-size: .85rem;
+}
+.cart-row-name  { flex: 1; font-weight: 600; color: var(--dark); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cart-row-price { color: var(--accent-d); font-weight: 700; white-space: nowrap; }
+
+.cart-qty-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1.5px solid var(--gray-l);
+  background: #fff;
+  color: var(--dark);
+  font-size: .9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .12s, border-color .12s;
+  flex-shrink: 0;
+}
+.cart-qty-btn:hover { background: #EFF6FF; border-color: var(--primary); }
+.cart-qty-val { min-width: 22px; text-align: center; font-weight: 700; font-size: .88rem; }
+
+.cart-remove-btn {
+  background: none;
+  border: none;
+  color: #EF4444;
+  cursor: pointer;
+  font-size: .85rem;
+  padding: 0 .2rem;
+  flex-shrink: 0;
+  transition: color .12s;
+}
+.cart-remove-btn:hover { color: #B91C1C; }
+
+.cart-total {
+  text-align: right;
+  font-size: .9rem;
+  color: var(--gray);
+  margin-bottom: .85rem;
+  padding-top: .6rem;
+  border-top: 1px dashed var(--gray-l);
+}
+.cart-total strong { color: var(--dark); font-size: 1rem; }
+
+/* ════════════════════════════════════════════════════════
+   NOTIFICATIONS
+════════════════════════════════════════════════════════ */
+.notif-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: #EF4444;
+  color: #fff;
+  font-size: .7rem;
+  font-weight: 700;
+  margin-left: auto;
+}
+
+.topnav-notif-dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: #EF4444;
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+}
+
+.notif-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.notif-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--gray-l);
+  transition: background .2s, border-color .2s;
+}
+.notif-unread { background: #EFF6FF; border-color: #BFDBFE; }
+.notif-read   { background: #FAFAFA; border-color: var(--gray-l); opacity: .85; }
+
+.notif-icon-wrap { flex-shrink: 0; }
+.notif-icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+.notif-icon-circle.green  { background: #D1FAE5; color: #059669; }
+.notif-icon-circle.blue   { background: #DBEAFE; color: #2563EB; }
+.notif-icon-circle.yellow { background: #FEF3C7; color: #D97706; }
+.notif-icon-circle.red    { background: #FEE2E2; color: #DC2626; }
+.notif-icon-circle.purple { background: #EDE9FE; color: #7C3AED; }
+
+.notif-body       { flex: 1; min-width: 0; }
+.notif-msg        { margin: 0 0 .35rem; font-size: .9rem; color: var(--dark); line-height: 1.5; }
+.notif-time       { font-size: .78rem; color: var(--gray); }
+.notif-time i     { margin-right: .3rem; }
+
+.notif-mark-btn {
+  flex-shrink: 0;
+  background: none;
+  border: 1.5px solid #BFDBFE;
+  border-radius: 8px;
+  color: #2563EB;
+  padding: .3rem .6rem;
+  cursor: pointer;
+  font-size: .8rem;
+  transition: background .15s;
+  align-self: center;
+}
+.notif-mark-btn:hover { background: #DBEAFE; }
+
+.notif-read-tick {
+  flex-shrink: 0;
+  color: #10B981;
+  font-size: .9rem;
+  align-self: center;
+}
+
+.notif-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--gray);
+}
+.notif-empty i {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
+  opacity: .4;
+}
+.notif-empty p { font-size: .9rem; max-width: 380px; margin: 0 auto; line-height: 1.6; }

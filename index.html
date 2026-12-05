@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Lake Hotel — Bahir Dar</title>
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ── Top Bar ─────────────────────────────────────────────── -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span><i class="fas fa-phone"></i> +251 583 20 9653</span>
+    <span><i class="fas fa-envelope"></i> info@grandlakehotel.com</span>
+    <span><i class="fas fa-map-marker-alt"></i> Bahir Dar, Ethiopia</span>
+    <div class="topbar-links">
+      <a href="login.html">Login</a>
+      <a href="register.html" class="btn-register">Register</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── Header / Nav ────────────────────────────────────────── -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon"><i class="fas fa-hotel"></i></div>
+      <div class="logo-text">
+        <span class="logo-name">Grand Lake Hotel</span>
+        <span class="logo-sub">Bahir Dar, Ethiopia</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="home.html">About</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#food">Food</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="register.html" class="btn-book">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ── Hero ────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">Welcome to Grand Lake Hotel</p>
+    <h1>Experience Luxury<br>on the Shore of<br><span>Lake Tana</span></h1>
+    <p class="hero-sub">Where Ethiopian excellence meets world-class comfort</p>
+    <div class="hero-btns">
+      <a href="register.html" class="btn-primary">Book Your Stay</a>
+      <a href="#rooms" class="btn-outline">Explore Rooms</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num" data-target="120">0</span><span>Rooms</span></div>
+    <div class="stat"><span class="stat-num" data-target="15">0</span><span>Years</span></div>
+    <div class="stat"><span class="stat-num" data-target="5000">0</span><span>Guests/Year</span></div>
+    <div class="stat"><span class="stat-num" data-target="98">0</span><span>% Satisfaction</span></div>
+  </div>
+</section>
+
+<!-- ── Quick Book Bar ───────────────────────────────────────── -->
+<section class="quick-book">
+  <form class="quick-book-form" action="register.html" method="get">
+    <div class="qb-field">
+      <label><i class="fas fa-calendar-check"></i> Check-in</label>
+      <input type="date" name="check_in" required />
+    </div>
+    <div class="qb-field">
+      <label><i class="fas fa-calendar-times"></i> Check-out</label>
+      <input type="date" name="check_out" required />
+    </div>
+    <div class="qb-field">
+      <label><i class="fas fa-users"></i> Guests</label>
+      <select name="guests">
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4+ Guests</option>
+      </select>
+    </div>
+    <div class="qb-field">
+      <label><i class="fas fa-bed"></i> Room Type</label>
+      <select name="type">
+        <option>Any Type</option>
+        <option>Single</option>
+        <option>Double</option>
+        <option>Suite</option>
+        <option>Deluxe</option>
+      </select>
+    </div>
+    <button type="submit" class="btn-primary">Check Availability</button>
+  </form>
+</section>
+
+<!-- ── About Strip ──────────────────────────────────────────── -->
+<section class="about-strip">
+  <div class="container">
+    <div class="about-img">
+      <div class="about-img-placeholder"><i class="fas fa-hotel"></i></div>
+    </div>
+    <div class="about-text">
+      <p class="section-tag">About Us</p>
+      <h2>A Legacy of Hotel Excellency<br>in the Heart of Ethiopia</h2>
+      <p>Nestled on the banks of the legendary Lake Tana — source of the Blue Nile — Grand Lake Hotel has been welcoming guests since 2010. We blend authentic Ethiopian warmth with modern luxury to create an unforgettable experience.</p>
+      <ul class="about-features">
+        <li><i class="fas fa-check-circle"></i> 120 elegantly furnished rooms &amp; suites</li>
+        <li><i class="fas fa-check-circle"></i> Lakeside restaurant &amp; rooftop bar</li>
+        <li><i class="fas fa-check-circle"></i> Conference &amp; event facilities</li>
+        <li><i class="fas fa-check-circle"></i> Spa, pool &amp; fitness centre</li>
+      </ul>
+      <a href="home.html" class="btn-primary">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Rooms ────────────────────────────────────────────────── -->
+<section class="rooms-section" id="rooms">
+  <div class="container">
+    <p class="section-tag">Accommodation</p>
+    <h2>Our Rooms &amp; Suites</h2>
+    <p class="section-sub">Choose from our carefully designed rooms, each offering a unique blend of comfort and style.</p>
+    <div class="rooms-grid">
+
+      <div class="room-card">
+        <div class="room-img room-img-single">
+          <span class="room-badge">From 80birr/night</span>
+        </div>
+        <div class="room-body">
+          <h3>Single Room</h3>
+          <p>Perfect for solo travellers. Cozy, well-appointed with city or garden views.</p>
+          <ul class="room-amenities">
+            <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+            <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+            <li><i class="fas fa-tv"></i> Smart TV</li>
+            <li><i class="fas fa-bath"></i> En-suite Bath</li>
+          </ul>
+          <a href="register.html" class="btn-book-room">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card featured">
+        <div class="room-img room-img-double">
+          <span class="room-badge">From 120birr/night</span>
+          <span class="room-popular">Most Popular</span>
+        </div>
+        <div class="room-body">
+          <h3>Double Room</h3>
+          <p>Ideal for couples or friends. Spacious with queen or twin beds and a private balcony.</p>
+          <ul class="room-amenities">
+            <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+            <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+            <li><i class="fas fa-tv"></i> Smart TV</li>
+            <li><i class="fas fa-coffee"></i> Mini Bar</li>
+          </ul>
+          <a href="register.html" class="btn-book-room">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img room-img-suite">
+          <span class="room-badge">From 160birr/night</span>
+        </div>
+        <div class="room-body">
+          <h3>Deluxe Room</h3>
+          <p>Elevated comfort with king bed, work desk, and complimentary breakfast included.</p>
+          <ul class="room-amenities">
+            <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+            <li><i class="fas fa-utensils"></i> Breakfast Incl.</li>
+            <li><i class="fas fa-tv"></i> Smart TV</li>
+            <li><i class="fas fa-concierge-bell"></i> Room Service</li>
+          </ul>
+          <a href="register.html" class="btn-book-room">Book Now</a>
+        </div>
+      </div>
+
+      <div class="room-card">
+        <div class="room-img room-img-deluxe">
+          <span class="room-badge">From 200birr/night</span>
+        </div>
+        <div class="room-body">
+          <h3>Luxury Suite</h3>
+          <p>The pinnacle of luxury. King bed, private lounge, jacuzzi, and panoramic lake views.</p>
+          <ul class="room-amenities">
+            <li><i class="fas fa-hot-tub"></i> Jacuzzi</li>
+            <li><i class="fas fa-glass-cheers"></i> Welcome Drink</li>
+            <li><i class="fas fa-concierge-bell"></i> Butler Service</li>
+            <li><i class="fas fa-mountain"></i> Lake View</li>
+          </ul>
+          <a href="register.html" class="btn-book-room">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Services ─────────────────────────────────────────────── -->
+<section class="services-section" id="services">
+  <div class="container">
+    <p class="section-tag">What We Offer</p>
+    <h2>Hotel Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-utensils"></i></div>
+        <h3>Restaurant &amp; Bar</h3>
+        <p>Savour authentic Ethiopian cuisine and international dishes at our lakeside restaurant.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-spa"></i></div>
+        <h3>Spa &amp; Wellness</h3>
+        <p>Rejuvenate with our full-service spa, sauna, and heated indoor pool.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+        <h3>Fitness Centre</h3>
+        <p>State-of-the-art gym open 24/7 for all guests.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Conference Rooms</h3>
+        <p>Modern meeting and event spaces for up to 500 delegates.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-shuttle-van"></i></div>
+        <h3>Airport Transfer</h3>
+        <p>Complimentary shuttle service to and from Bahir Dar Airport.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-water"></i></div>
+        <h3>Lake Tana Tours</h3>
+        <p>Guided boat tours to the ancient island monasteries of Lake Tana.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Food Samples ───────────────────────────────────────────── -->
+<section class="food-section" id="food">
+  <div class="container">
+    <p class="section-tag">Our Cuisine</p>
+    <h2>Food &amp; Dining</h2>
+    <p class="section-sub">A taste of what awaits you — from authentic Ethiopian flavours to international favourites.</p>
+    <div class="food-samples-grid">
+
+      <!-- Ethiopian Traditional -->
+      <div class="food-sample-card">
+        <div class="food-sample-img">
+          <img src="https://images.unsplash.com/photo-1567364816519-cbc9c4ffe1eb?w=700&q=80&auto=format&fit=crop"
+               alt="Ethiopian traditional food — injera and wot" loading="lazy" />
+        </div>
+        <div class="food-sample-body">
+          <h3>Ethiopian Traditional</h3>
+          <p>Authentic injera with rich wot stews, tibs, and kitfo crafted by our local chefs.</p>
+        </div>
+      </div>
+
+      <!-- Lake Tana Seafood — featured -->
+      <div class="food-sample-card food-sample-featured">
+        <div class="food-sample-img">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=700&q=80&auto=format&fit=crop"
+               alt="Grilled fish from Lake Tana" loading="lazy" />
+          <span class="food-sample-label">Chef's Special</span>
+        </div>
+        <div class="food-sample-body">
+          <h3>Lake Tana Seafood</h3>
+          <p>Freshly caught fish from Lake Tana, grilled to perfection — a signature dish unique to our lakeside location.</p>
+        </div>
+      </div>
+
+      <!-- International Cuisine -->
+      <div class="food-sample-card">
+        <div class="food-sample-img">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80&auto=format&fit=crop"
+               alt="International cuisine — grilled steak and salad" loading="lazy" />
+        </div>
+        <div class="food-sample-body">
+          <h3>International Cuisine</h3>
+          <p>Continental and international dishes for guests who enjoy familiar flavours from around the world.</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="food-samples-cta">
+      <a href="register.html" class="btn-primary">Explore Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Gallery ─────────────────────────────────────────────── -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <p class="section-tag">Visual Tour</p>
+    <h2>Gallery</h2>
+    <p class="section-sub">A glimpse into the beauty and comfort of Grand Lake Hotel.</p>
+
+    <!-- Filter Tabs -->
+    <div class="gallery-filters">
+      <button class="gf-btn active" data-filter="all">All</button>
+      <button class="gf-btn" data-filter="rooms">Rooms</button>
+      <button class="gf-btn" data-filter="dining">Dining</button>
+      <button class="gf-btn" data-filter="amenities">Amenities</button>
+      <button class="gf-btn" data-filter="exterior">Exterior</button>
+    </div>
+
+    <div class="gallery-grid">
+
+      <!-- Hotel Exterior — large -->
+      <div class="gallery-item g-large" data-category="exterior">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80&auto=format&fit=crop"
+             alt="Grand Lake Hotel exterior view" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-hotel"></i> Hotel Exterior</div>
+      </div>
+
+      <!-- Luxury Suite -->
+      <div class="gallery-item" data-category="rooms">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80&auto=format&fit=crop"
+             alt="Luxury suite interior" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-bed"></i> Luxury Suite</div>
+      </div>
+
+      <!-- Restaurant -->
+      <div class="gallery-item" data-category="dining">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80&auto=format&fit=crop"
+             alt="Lakeside restaurant" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-utensils"></i> Restaurant</div>
+      </div>
+
+      <!-- Pool Area -->
+      <div class="gallery-item" data-category="amenities">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80&auto=format&fit=crop"
+             alt="Outdoor swimming pool" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-swimming-pool"></i> Pool Area</div>
+      </div>
+
+      <!-- Lake View -->
+      <div class="gallery-item" data-category="exterior">
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80&auto=format&fit=crop"
+             alt="Scenic lake view from hotel" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-water"></i> Lake View</div>
+      </div>
+
+      <!-- Spa -->
+      <div class="gallery-item" data-category="amenities">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80&auto=format&fit=crop"
+             alt="Spa and wellness centre" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-spa"></i> Spa &amp; Wellness</div>
+      </div>
+
+      <!-- Double Room -->
+      <div class="gallery-item" data-category="rooms">
+        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80&auto=format&fit=crop"
+             alt="Elegant double room" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-bed"></i> Double Room</div>
+      </div>
+
+      <!-- Rooftop Bar -->
+      <div class="gallery-item" data-category="dining">
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80&auto=format&fit=crop"
+             alt="Rooftop bar with panoramic views" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-glass-cheers"></i> Rooftop Bar</div>
+      </div>
+
+      <!-- Conference Room — large -->
+      <div class="gallery-item g-large" data-category="amenities">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=900&q=80&auto=format&fit=crop"
+             alt="Modern conference and event hall" loading="lazy" />
+        <div class="gallery-caption"><i class="fas fa-chalkboard-teacher"></i> Conference Hall</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Lightbox overlay -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <button class="lb-prev"  id="lbPrev"  aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <button class="lb-next"  id="lbNext"  aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    <div class="lb-content">
+      <img id="lbImg" src="" alt="" />
+      <p id="lbCaption"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ─────────────────────────────────────────── -->
+<section class="testimonials-section">
+  <div class="container">
+    <p class="section-tag">Guest Reviews</p>
+    <h2>What Our Guests Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"Absolutely stunning views of Lake Tana. The staff were incredibly warm and the food was exceptional. Will definitely return!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+        <span class="author-name">TEDDY</span><span class="author-location">Bahir Dar, Ethiopia</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"The suite was magnificent. Waking up to the lake every morning was a dream. The boat tour to the monasteries was unforgettable."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <span class="author-name">yordanos</span><span class="author-location">Lendon , Brtain</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+        <p>"Best hotel in Bahir Dar by far. The conference facilities were perfect for our corporate retreat. Highly recommended."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+          <span class="author-name">Abebe Chala</span><span class="author-location">Addis Ababa, Ethiopia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────────── -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <p class="section-tag">Get In Touch</p>
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><strong>Address</strong><p>Lakeside Road, Bahir Dar, Amhara Region, Ethiopia</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div><strong>Phone</strong><p>+251 583 20 9653</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div><strong>Email</strong><p>info@grandlakehotel.com</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div><strong>Front Desk</strong><p>Open 24 hours, 7 days a week</p></div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleContact(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="contact-success" class="form-success" style="display:none;">
+          <i class="fas fa-check-circle"></i> Message sent! We'll get back to you shortly.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ───────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="footer-logo">
+        <i class="fas fa-hotel"></i>
+        <span>Grand Lake Hotel</span>
+      </div>
+      <p>Luxury hospitality on the shores of Lake Tana, Bahir Dar, Ethiopia. Your comfort is our passion.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home.html">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#food">Food</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Guest Portal</h4>
+      <ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="customer/customer.php">My Bookings</a></li>
+        <li><a href="profile.php">My Profile</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Subscribe for exclusive offers and updates.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault()">
+        <input type="email" placeholder="Your email address" />
+        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Grand Lake Hotel, Bahir Dar. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// Counter animation
+function animateCounters() {
+  document.querySelectorAll('.stat-num').forEach(el => {
+    const target = parseInt(el.dataset.target);
+    let count = 0;
+    const step = Math.ceil(target / 60);
+    const timer = setInterval(() => {
+      count = Math.min(count + step, target);
+      el.textContent = count.toLocaleString();
+      if (count >= target) clearInterval(timer);
+    }, 30);
+  });
+}
+
+// Intersection observer for counters
+const heroStats = document.querySelector('.hero-stats');
+if (heroStats) {
+  new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) animateCounters();
+  }, { threshold: 0.5 }).observe(heroStats);
+}
+
+// Hamburger menu
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.querySelector('.main-nav').classList.toggle('open');
+});
+
+// Contact form
+function handleContact(e) {
+  e.preventDefault();
+  document.getElementById('contact-success').style.display = 'block';
+  e.target.reset();
+}
+
+// Set min date for booking form
+const today = new Date().toISOString().split('T')[0];
+document.querySelectorAll('input[type="date"]').forEach(i => i.min = today);
+
+// Sticky header
+window.addEventListener('scroll', () => {
+  document.querySelector('.site-header').classList.toggle('scrolled', window.scrollY > 80);
+});
+
+// ── Gallery filter tabs ───────────────────────────────────
+document.querySelectorAll('.gf-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.gf-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      const match = filter === 'all' || item.dataset.category === filter;
+      item.classList.toggle('hidden', !match);
+      // reset g-large only for exterior items when filtered
+      if (filter !== 'all' && item.classList.contains('g-large') && !match) {
+        item.style.gridColumn = '';
+      }
+    });
+  });
+});
+
+// ── Lightbox ──────────────────────────────────────────────
+const lightbox  = document.getElementById('lightbox');
+const lbImg     = document.getElementById('lbImg');
+const lbCaption = document.getElementById('lbCaption');
+let galleryImgs = [];
+let lbIndex     = 0;
+
+function buildGalleryList() {
+  galleryImgs = [...document.querySelectorAll('.gallery-item:not(.hidden) img')];
+}
+
+function openLightbox(img) {
+  buildGalleryList();
+  lbIndex = galleryImgs.indexOf(img);
+  showLbImage(lbIndex);
+  lightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function showLbImage(i) {
+  const img = galleryImgs[i];
+  lbImg.src = img.src.replace(/w=\d+/, 'w=1400');
+  lbImg.alt = img.alt;
+  lbCaption.textContent = img.closest('.gallery-item').querySelector('.gallery-caption').textContent.trim();
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.gallery-item').forEach(item => {
+  item.addEventListener('click', () => openLightbox(item.querySelector('img')));
+});
+
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', () => {
+  lbIndex = (lbIndex - 1 + galleryImgs.length) % galleryImgs.length;
+  showLbImage(lbIndex);
+});
+document.getElementById('lbNext').addEventListener('click', () => {
+  lbIndex = (lbIndex + 1) % galleryImgs.length;
+  showLbImage(lbIndex);
+});
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('active')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft')  { lbIndex = (lbIndex - 1 + galleryImgs.length) % galleryImgs.length; showLbImage(lbIndex); }
+  if (e.key === 'ArrowRight') { lbIndex = (lbIndex + 1) % galleryImgs.length; showLbImage(lbIndex); }
+});
+</script>
+</body>
+</html>
